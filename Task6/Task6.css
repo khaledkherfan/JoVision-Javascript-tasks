@@ -1,0 +1,15 @@
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    top: 35%;
+    left: 42%;
+    width: 300px;
+    height: 150px;
+    position: absolute;
+
+}
+
+button {
+    padding: 15px;
+}
